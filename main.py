@@ -29,13 +29,14 @@ def contains_substring(array, target, case_sensitive=False):
 
 
 # creating a pdf reader object
-reader = PdfReader('265.26 SUSPECT.pdf')
-# reader = PdfReader('C920UW9B.pdf')
+# reader = PdfReader('Import Report CODIS.pdf')
+# reader = PdfReader('265.26 SUSPECT.pdf')
+reader = PdfReader('C920UW9B.pdf')
 
 # printing number of pages in pdf file
 # print(len(reader.pages))
 
-key_words = ['Convicted Offender', 'Suspect, Known']
+key_words = ['Convicted Offender', 'Suspect, Known', 'Legal']
 
 final_text = ''
 
